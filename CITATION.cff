@@ -1,0 +1,18 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: Proyecto Modelado
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Ariel Isai
+    family-names: Perez Manzano
+    email: L20211610@tectijuana.edu.mx
+    affiliation: TecNM/IT Tijuana
+repository-code: 'https://github.com/l20211610-svg/PMODELADO'
+license: BSD-2-Clause
+version: '1.0'
+date-released: '2026-12-16'
