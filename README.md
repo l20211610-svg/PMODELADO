@@ -7,7 +7,7 @@ Repositorio académico de la asignatura **Modelado Matemático**, correspondient
 
 El caso de estudio analiza un sistema autónomo de tres ecuaciones diferenciales ordinarias (EDO) no lineales con siete parámetros ($p_1, \dots, p_7$) para describir la dinámica temporal (en días) de un cultivo microbiano en lote (*batch*) para la producción de ácido láctico a partir de series de tiempo normalizadas y suavizadas.
 
-* **Autor:** Ariel Isai Perez Manzano
+* **Autor:** Ing. Ariel Isai Perez Manzano
 * **Docente:** Dr. Paul Antonio Valle Trujillo
 * **Departamento:** Ingeniería Eléctrica y Electrónica
 * **Institución:** Tecnológico Nacional de México / Instituto Tecnológico de Tijuana
